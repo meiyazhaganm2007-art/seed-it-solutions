@@ -104,8 +104,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.11-sum-of-two-integers",
       "lastSolvedAt": "2026-12-17T02:39:55.341Z"
+    },
+    "Q0.12": {
+      "questionId": "Q0.12",
+      "title": "Product of Two Integers",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.12-product-of-two-integers",
+      "lastSolvedAt": "2026-12-17T02:40:02.710Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T02:39:55.341Z"
+  "lastSynced": "2026-12-17T02:40:02.711Z"
 }
