@@ -273,8 +273,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.46-classify-character-type",
       "lastSolvedAt": "2026-12-18T14:45:35.897Z"
+    },
+    "Q0.32": {
+      "questionId": "Q0.32",
+      "title": "Odd or Even Parity Check",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.32-odd-or-even-parity-check",
+      "lastSolvedAt": "2026-12-18T14:45:40.459Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T14:45:35.898Z"
+  "lastSynced": "2026-12-18T14:45:40.459Z"
 }
