@@ -299,8 +299,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.48-simple-arithmetic-expression-evaluator",
       "lastSolvedAt": "2026-12-18T14:46:02.100Z"
+    },
+    "Q0.44": {
+      "questionId": "Q0.44",
+      "title": "Valid Triangle by Three Sides",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides",
+      "lastSolvedAt": "2026-12-18T14:46:18.060Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T14:46:11.728Z"
+  "lastSynced": "2026-12-18T14:46:18.060Z"
 }
