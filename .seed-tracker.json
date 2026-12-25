@@ -416,8 +416,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.164-product-of-digits-of-a-number",
       "lastSolvedAt": "2026-12-25T12:02:44.920Z"
+    },
+    "Q0.93": {
+      "questionId": "Q0.93",
+      "title": "Reverse Lowercase Alphabet Triangle Pattern",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.93-reverse-lowercase-alphabet-triangle-pattern",
+      "lastSolvedAt": "2026-12-25T12:02:51.454Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T12:02:44.920Z"
+  "lastSynced": "2026-12-25T12:02:51.455Z"
 }
