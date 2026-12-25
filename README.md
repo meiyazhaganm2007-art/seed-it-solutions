@@ -14,9 +14,9 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-25 | [Q0.93 - Reverse Lowercase Alphabet Triangle Pattern](./Problems/Level-1/Math/Q0.93-reverse-lowercase-alphabet-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.93-reverse-lowercase-alphabet-triangle-pattern) |
 | 2026-12-25 | [Q0.164 - Product of Digits of a Number](./Problems/Level-1/Math/Q0.164-product-of-digits-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.164-product-of-digits-of-a-number) |
 | 2026-12-25 | [Q0.165 - Print Digits in Reverse Order](./Problems/Level-1/Math/Q0.165-print-digits-in-reverse-order) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.165-print-digits-in-reverse-order) |
-| 2026-12-25 | [Q0.93 - Reverse Lowercase Alphabet Triangle Pattern](./Problems/Level-1/Math/Q0.93-reverse-lowercase-alphabet-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.93-reverse-lowercase-alphabet-triangle-pattern) |
 | 2026-12-25 | [Q0.166 - Reverse Digits of a Number](./Problems/Level-1/Math/Q0.166-reverse-digits-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.166-reverse-digits-of-a-number) |
 | 2026-12-25 | [Q0.163 - Sum of Digits of a Number](./Problems/Level-1/Math/Q0.163-sum-of-digits-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.163-sum-of-digits-of-a-number) |
 | 2026-12-24 | [Q0.268 - Swap First and Last Words in Sentence](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) |
