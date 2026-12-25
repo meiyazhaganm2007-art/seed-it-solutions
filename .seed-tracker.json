@@ -403,8 +403,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.166-reverse-digits-of-a-number",
       "lastSolvedAt": "2026-12-25T11:59:49.479Z"
+    },
+    "Q0.164": {
+      "questionId": "Q0.164",
+      "title": "Product of Digits of a Number",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.164-product-of-digits-of-a-number",
+      "lastSolvedAt": "2026-12-25T12:02:44.920Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T11:59:49.479Z"
+  "lastSynced": "2026-12-25T12:02:44.920Z"
 }
