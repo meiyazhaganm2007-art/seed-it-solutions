@@ -4,18 +4,19 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-33%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-5-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-28-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-34%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-6-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-28-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 33 solutions
+- **JAVA**: 34 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
-| 2026-12-25 | [Q0.93 - Reverse Lowercase Alphabet Triangle Pattern](./Problems/Level-1/Math/Q0.93-reverse-lowercase-alphabet-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.93-reverse-lowercase-alphabet-triangle-pattern) |
 | 2026-12-25 | [Q0.164 - Product of Digits of a Number](./Problems/Level-1/Math/Q0.164-product-of-digits-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.164-product-of-digits-of-a-number) |
+| 2026-12-25 | [Q0.165 - Print Digits in Reverse Order](./Problems/Level-1/Math/Q0.165-print-digits-in-reverse-order) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.165-print-digits-in-reverse-order) |
+| 2026-12-25 | [Q0.93 - Reverse Lowercase Alphabet Triangle Pattern](./Problems/Level-1/Math/Q0.93-reverse-lowercase-alphabet-triangle-pattern) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.93-reverse-lowercase-alphabet-triangle-pattern) |
 | 2026-12-25 | [Q0.166 - Reverse Digits of a Number](./Problems/Level-1/Math/Q0.166-reverse-digits-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.166-reverse-digits-of-a-number) |
 | 2026-12-25 | [Q0.163 - Sum of Digits of a Number](./Problems/Level-1/Math/Q0.163-sum-of-digits-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.163-sum-of-digits-of-a-number) |
 | 2026-12-24 | [Q0.268 - Swap First and Last Words in Sentence](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) |
@@ -38,12 +39,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-17 | [Q0.17 - Octal or Hexadecimal to Decimal](./Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal) |
 | 2026-12-17 | [Q0.16 - Zero Padded Integer Formatting](./Problems/Level-1/General/Q0.16-zero-padded-integer-formatting) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.16-zero-padded-integer-formatting) |
 | 2026-12-17 | [Q0.22 - Print Float in Scientific Notation](./Problems/Level-1/General/Q0.22-print-float-in-scientific-notation) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.22-print-float-in-scientific-notation) |
-| 2026-12-17 | [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (33 Problems)</b></summary>
+<summary><b>Level 1 (34 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · java
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · java
@@ -76,6 +76,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.152 — Average of Array Elements](./Problems/Level-1/General/Q0.152-average-of-array-elements) `Easy` · java
 - [Q0.163 — Sum of Digits of a Number](./Problems/Level-1/Math/Q0.163-sum-of-digits-of-a-number) `Beginner` · java
 - [Q0.164 — Product of Digits of a Number](./Problems/Level-1/Math/Q0.164-product-of-digits-of-a-number) `Beginner` · java
+- [Q0.165 — Print Digits in Reverse Order](./Problems/Level-1/Math/Q0.165-print-digits-in-reverse-order) `Beginner` · java
 - [Q0.166 — Reverse Digits of a Number](./Problems/Level-1/Math/Q0.166-reverse-digits-of-a-number) `Beginner` · java
 - [Q0.268 — Swap First and Last Words in Sentence](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) `Easy` · java
 
