@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-30%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-2-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-28-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-31%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-3-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-28-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 30 solutions
+- **JAVA**: 31 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-25 | [Q0.166 - Reverse Digits of a Number](./Problems/Level-1/Math/Q0.166-reverse-digits-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.166-reverse-digits-of-a-number) |
 | 2026-12-25 | [Q0.163 - Sum of Digits of a Number](./Problems/Level-1/Math/Q0.163-sum-of-digits-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.163-sum-of-digits-of-a-number) |
 | 2026-12-24 | [Q0.268 - Swap First and Last Words in Sentence](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) |
 | 2026-12-23 | [Q0.152 - Average of Array Elements](./Problems/Level-1/General/Q0.152-average-of-array-elements) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.152-average-of-array-elements) |
@@ -38,12 +39,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-17 | [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) |
 | 2026-12-17 | [Q0.12 - Product of Two Integers](./Problems/Level-1/General/Q0.12-product-of-two-integers) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.12-product-of-two-integers) |
 | 2026-12-17 | [Q0.11 - Sum of Two Integers](./Problems/Level-1/General/Q0.11-sum-of-two-integers) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.11-sum-of-two-integers) |
-| 2026-12-17 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/General/Q0.3-print-percent-symbols) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.3-print-percent-symbols) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (30 Problems)</b></summary>
+<summary><b>Level 1 (31 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · java
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · java
@@ -74,6 +74,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.148 — Descending Consecutive Sequence from Total Sum](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) `Easy` · java
 - [Q0.152 — Average of Array Elements](./Problems/Level-1/General/Q0.152-average-of-array-elements) `Easy` · java
 - [Q0.163 — Sum of Digits of a Number](./Problems/Level-1/Math/Q0.163-sum-of-digits-of-a-number) `Beginner` · java
+- [Q0.166 — Reverse Digits of a Number](./Problems/Level-1/Math/Q0.166-reverse-digits-of-a-number) `Beginner` · java
 - [Q0.268 — Swap First and Last Words in Sentence](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) `Easy` · java
 
 </details>
